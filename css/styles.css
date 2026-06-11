@@ -1,0 +1,72 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, green, yellow);
+    text-align: center;
+}
+
+/* título */
+h1 {
+    color: white;
+    padding: 20px;
+}
+
+/* container dos jogadores */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* card dos jogadores */
+.card {
+    background: white;
+    margin: 10px;
+    padding: 15px;
+    width: 160px;
+    border-radius: 10px;
+}
+
+/* imagens iguais */
+.card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* lista */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: white;
+    margin: 5px auto;
+    width: 200px;
+    padding: 8px;
+    border-radius: 8px;
+}
+
+/* formulário */
+input, textarea {
+    width: 200px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* botão */
+button {
+    background: green;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkgreen;
+}
